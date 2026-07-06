@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>📋 Trello Style Kanban Board</h1>
+    <p>Manage your tasks with drag and drop</p>
+</header>
+
+<div class="add-task">
+
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a new task..."
+    >
+
+    <button onclick="addTask()">
+        ➕ Add Task
+    </button>
+
+</div>
+
+<div class="board">
+
+    <!-- TO DO -->
+
+    <div class="column">
+
+        <h2>📋 To Do</h2>
+
+        <div
+            id="todo"
+            class="task-list"
+            ondrop="drop(event)"
+            ondragover="allowDrop(event)"
+        >
+
+        </div>
+
+    </div>
+
+    <!-- IN PROGRESS -->
+
+    <div class="column">
+
+        <h2>🚀 In Progress</h2>
+
+        <div
+            id="progress"
+            class="task-list"
+            ondrop="drop(event)"
+            ondragover="allowDrop(event)"
+        >
+
+        </div>
+
+    </div>
+
+    <!-- DONE -->
+
+    <div class="column">
+
+        <h2>✅ Done</h2>
+
+        <div
+            id="done"
+            class="task-list"
+            ondrop="drop(event)"
+            ondragover="allowDrop(event)"
+        >
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

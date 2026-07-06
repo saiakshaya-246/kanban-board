@@ -1,0 +1,145 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    padding:25px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.add-task{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:30px;
+    flex-wrap:wrap;
+}
+
+.add-task input{
+    width:350px;
+    max-width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+.add-task button{
+    background:#2196f3;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+.add-task button:hover{
+    background:#1976d2;
+    transform:scale(1.05);
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.column{
+    background:white;
+    border-radius:18px;
+    padding:20px;
+    min-height:500px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.column h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.task-list{
+    min-height:420px;
+}
+
+.card{
+    background:#eef6ff;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+    cursor:grab;
+    transition:.3s;
+    position:relative;
+    word-wrap:break-word;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+.card.dragging{
+    opacity:.5;
+}
+
+.delete-btn{
+    position:absolute;
+    top:8px;
+    right:10px;
+    border:none;
+    background:#f44336;
+    color:white;
+    border-radius:50%;
+    width:25px;
+    height:25px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background:#d32f2f;
+}
+
+.task-list.drag-over{
+    background:#dff5ff;
+    border:2px dashed #2196f3;
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .add-task{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .add-task input{
+        width:100%;
+    }
+
+}
